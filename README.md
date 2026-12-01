@@ -16,4 +16,4 @@ Then open http://localhost:8000 in a desktop browser. Move with WASD/arrows, cli
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=__REFERRAL__&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=agv5b73a&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
